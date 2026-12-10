@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-14",
+ "updated": "2026-12-10",
  "apps": [
   {
    "id": "agents",
@@ -26,7 +26,7 @@
     "darwin",
     "linux"
    ],
-   "size": 11771,
+   "size": 11714,
    "files": 5,
    "collection": "default",
    "author": "MathieuDvv"
@@ -43,7 +43,7 @@
     "darwin",
     "linux"
    ],
-   "size": 7632,
+   "size": 7616,
    "files": 4,
    "collection": "default",
    "author": "MathieuDvv"
@@ -60,7 +60,7 @@
     "darwin",
     "linux"
    ],
-   "size": 4389,
+   "size": 4373,
    "files": 4,
    "collection": "default",
    "author": "MathieuDvv"
@@ -93,7 +93,7 @@
     "darwin",
     "linux"
    ],
-   "size": 51279,
+   "size": 51261,
    "files": 6,
    "collection": "developer",
    "author": "MathieuDvv",
@@ -109,7 +109,7 @@
    "platforms": [
     "win32"
    ],
-   "size": 26711,
+   "size": 26421,
    "files": 7,
    "collection": "default",
    "author": "MathieuDvv"
@@ -126,7 +126,7 @@
     "darwin",
     "linux"
    ],
-   "size": 136552,
+   "size": 136105,
    "files": 9,
    "collection": "developer",
    "author": "MathieuDvv",
@@ -144,7 +144,7 @@
     "darwin",
     "linux"
    ],
-   "size": 38569,
+   "size": 38072,
    "files": 11,
    "collection": "default",
    "author": "MathieuDvv"
@@ -161,7 +161,7 @@
     "darwin",
     "linux"
    ],
-   "size": 55931,
+   "size": 55454,
    "files": 7,
    "collection": "developer",
    "author": "MathieuDvv",
@@ -179,7 +179,7 @@
     "darwin",
     "linux"
    ],
-   "size": 5668,
+   "size": 5623,
    "files": 5,
    "collection": "developer",
    "author": "MathieuDvv",
